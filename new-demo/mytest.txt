@@ -1,0 +1,3 @@
+this is the test of git 
+using new dirc , and in that new file 
+pushing in master
