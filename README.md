@@ -2,9 +2,9 @@
 
 [![Linkedin: Atharv](https://img.shields.io/badge/-Atharv-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/atharvkhonde/)
 
-- 🔬 I’m currently Experimenting with Trading , Video Editing , UI/UX.
-- 📝 I’m currently learning Python , OOP's , DSA.
-- 🗣 Ask me about Swing Trading , UI/UX.
+- 🔬 I’m currently Experimenting with Docker , K8s , AWS.
+- 📝 I’m currently learning System Design.
+- 🗣 Ask me about Cloud , DevOps.
 - 🤙🏻 Connect with me on:  👇🏻
 
 <!-----Social Profile Buttons------>
